@@ -5,7 +5,7 @@ import os
 import base64
 
 # Cosine similarity threshold for embedding comparison
-MATCH_THRESHOLD = 0.75
+MATCH_THRESHOLD = 0.70
 
 # OpenCV face detector — already installed, no download
 CASCADE_PATH = cv2.data.haarcascades + \
