@@ -1,31 +1,4 @@
-# Virtual environment
-venv/
-env/
-
-# Database
-backend/proctoring.db
-
-# Violation screenshots
-violations/
-
-# Python cache
+backend/proctor/
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
-.Python
-
-# Environment variables
-.env
-
-# OS files
 .DS_Store
-Thumbs.db
-
-# IDE files
-.vscode/
-.idea/
-
-
-# Logs
-*.log
